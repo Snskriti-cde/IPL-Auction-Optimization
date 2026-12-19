@@ -1,0 +1,483 @@
+auction_year,name,team,price_cr,role_auction,nationality,base_price_cr,capped,bbb_name,match_conf
+2013,Akila Dananjaya,Chennai Super Kings,0.1088,All-Rounder,,,,A Dananjaya,low
+2013,Jesse Ryder,Delhi Capitals,1.4144,All-Rounder,,,,JD Ryder,low
+2013,Sachithra Senanayaka,Kolkata Knight Riders,3.4,All-Rounder,,,,,none
+2013,Philip Hughes,Mumbai Indians,0.544,Batter,,,,,none
+2013,Ajantha Mendis,Pune Warriors India,3.944,Bowler,,,,,ambiguous
+2013,Kane Richardson,Pune Warriors India,3.808,Bowler,,,,KW Richardson,low
+2013,Abhishek Nayar,Pune Warriors India,3.672,All-Rounder,,,,AM Nayar,low
+2013,Michael Clarke,Pune Warriors India,2.176,Batter,,,,MJ Clarke,low
+2013,Fidel Edwards,Rajasthan Royals,1.1424,Bowler,,,,FH Edwards,low
+2013,Christopher Barnwell,Royal Challengers Bengaluru,0.272,All-Rounder,,,,,none
+2013,Sudeep Tyagi,Sunrisers Hyderabad,0.544,Bowler,,,,S Tyagi,low
+2013,Clinton McKay,Sunrisers Hyderabad,0.544,Bowler,,,,CJ McKay,low
+2013,Nathan McCullum,Sunrisers Hyderabad,0.544,Bowler,,,,NL McCullum,low
+2014,Matt Henry,Chennai Super Kings,0.3,Bowler,,,,MJ Henry,low
+2014,Ronit More,Chennai Super Kings,0.1,Bowler,,,,RG More,low
+2014,Baba Aparajith,Chennai Super Kings,0.1,Batter,,,,,none
+2014,Saurabh Tiwary,Delhi Capitals,0.7,Batter,,,,SS Tiwary,low
+2014,Rahul Shukla,Delhi Capitals,0.4,Bowler,,,,,ambiguous
+2014,Jayant Yadav,Delhi Capitals,0.1,All-Rounder,,,,J Yadav,low
+2014,HS Sharath,Delhi Capitals,0.1,Bowler,,,,,none
+2014,Milind Kumar,Delhi Capitals,0.1,Batter,,,,,ambiguous
+2014,Thisara Perera,Punjab Kings,1.6,All-Rounder,,,,NLTC Perera,low
+2014,Gurkirat Singh Mann,Punjab Kings,1.3,Batter,,,,,none
+2014,Sandeep Sharma,Punjab Kings,0.85,Bowler,,,,,ambiguous
+2014,Shardul Narendra Thakur,Punjab Kings,0.2,Bowler,,,,SN Thakur,low
+2014,Anureet Singh,Punjab Kings,0.2,Bowler,,,,,ambiguous
+2014,Shivam Sharma,Punjab Kings,0.1,Bowler,,,,,ambiguous
+2014,Veer Pratap Singh,Kolkata Knight Riders,0.4,Bowler,,,,,ambiguous
+2014,Kuldeep Singh Yadav,Kolkata Knight Riders,0.4,Bowler,,,,,ambiguous
+2014,Debabrata Das,Kolkata Knight Riders,0.2,Wicketkeeper,,,,DB Das,low
+2014,Sayan Sekhar Mandal,Kolkata Knight Riders,0.1,All-Rounder,,,,,none
+2014,Jalaj Saxena,Mumbai Indians,0.9,All-Rounder,,,,Jalaj S Saxena,low
+2014,Josh Hazlewood,Mumbai Indians,0.5,Bowler,,,,JR Hazlewood,low
+2014,Apoorv Vijay Wankhade,Mumbai Indians,0.1,Batter,,,,,none
+2014,Sushant Marathe,Mumbai Indians,0.1,Wicketkeeper,,,,,none
+2014,Iqbal Abdullah,Rajasthan Royals,0.65,All-Rounder,,,,,none
+2014,Deepak Hooda,Rajasthan Royals,0.4,Bowler,,,,DJ Hooda,low
+2014,Ankush Bains,Rajasthan Royals,0.1,Wicketkeeper,,,,,none
+2014,Amit Mishra,Rajasthan Royals,0.1,Bowler,,,,A Mishra,low
+2014,Sandeep Warrier,Royal Challengers Bengaluru,0.1,Bowler,,,,S Sandeep Warrier,low
+2014,Tanmay Mishra,Royal Challengers Bengaluru,0.1,Batter,,,,,none
+2014,Brendan Taylor,Sunrisers Hyderabad,0.3,Wicketkeeper,,,,,none
+2014,Prasanth Parameswaran,Sunrisers Hyderabad,0.3,Bowler,,,,P Parameswaran,low
+2014,Amit Paunikar,Sunrisers Hyderabad,0.2,Wicketkeeper,,,,AG Paunikar,low
+2014,Ashish Reddy,Sunrisers Hyderabad,0.2,Bowler,,,,,ambiguous
+2014,Ricky Bhui,Sunrisers Hyderabad,0.1,Batter,,,,RK Bhui,low
+2014,Chama Milind,Sunrisers Hyderabad,0.1,Bowler,,,,,none
+2014,Manprit Juneja,Sunrisers Hyderabad,0.1,Batter,,,,MC Juneja,low
+2015,Irfan Pathan,Chennai Super Kings,1.5,All-Rounder,,,,IK Pathan,low
+2015,Rahul Sharma,Chennai Super Kings,0.3,Bowler,,,,,ambiguous
+2015,Kyle Abbott,Chennai Super Kings,0.3,Bowler,,,,KJ Abbott,low
+2015,Andrew Tye,Chennai Super Kings,0.2,Bowler,,,,AJ Tye,low
+2015,Pratyush Singh,Chennai Super Kings,0.1,All-Rounder,,,,,ambiguous
+2015,Ankush Bains,Chennai Super Kings,0.1,Wicketkeeper,,,,,none
+2015,Eklavya Dwivedi,Chennai Super Kings,0.1,Wicketkeeper,,,,ER Dwivedi,low
+2015,Domnic Joseph Muthuswamy,Delhi Capitals,0.75,Bowler,,,,,none
+2015,Travis Head,Delhi Capitals,0.3,Batter,,,,TM Head,low
+2015,Marcus Stoinis,Delhi Capitals,0.25,All-Rounder,,,,MP Stoinis,low
+2015,Kona Srikar Bharat,Delhi Capitals,0.1,Wicketkeeper,,,,KS Bharat,low
+2015,K.K. Jiyaz,Delhi Capitals,0.1,Bowler,,,,,none
+2015,Nikhil Shankar Naik,Punjab Kings,0.3,Wicketkeeper,,,,NS Naik,low
+2015,Yogesh Gowalkar,Punjab Kings,0.1,All-Rounder,,,,,none
+2015,James Neesham,Kolkata Knight Riders,0.5,All-Rounder,,,,JDS Neesham,low
+2015,Aditya Garhwal,Kolkata Knight Riders,0.25,All-Rounder,,,,,none
+2015,Sheldon Jackson,Kolkata Knight Riders,0.15,Batter,,,,SP Jackson,low
+2015,Sumit Narwal,Kolkata Knight Riders,0.1,All-Rounder,,,,S Narwal,low
+2015,Vaibhav Rawal,Kolkata Knight Riders,0.1,All-Rounder,,,,,none
+2015,Abhimanyu Mithun,Mumbai Indians,0.3,Bowler,,,,A Mithun,low
+2015,Aiden Blizzard,Mumbai Indians,0.3,Batter,,,,AC Blizzard,low
+2015,Akshay Wakhare,Mumbai Indians,0.1,Bowler,,,,,none
+2015,Nitish Rana,Mumbai Indians,0.1,All-Rounder,,,,N Rana,low
+2015,Siddhesh Dinesh Lad,Mumbai Indians,0.1,All-Rounder,,,,SD Lad,low
+2015,J. Suchitch,Mumbai Indians,0.1,All-Rounder,,,,,none
+2015,Barinder Singh Saran,Rajasthan Royals,0.1,Bowler,,,,,none
+2015,Dinesh Salunkhe,Rajasthan Royals,0.1,All-Rounder,,,,D Salunkhe,low
+2015,Sagar Trivedi,Rajasthan Royals,0.1,All-Rounder,,,,SK Trivedi,low
+2015,Pardeep Sahu,Rajasthan Royals,0.1,All-Rounder,,,,P Sahu,low
+2015,Adam Milne,Royal Challengers Bengaluru,0.7,Bowler,,,,AF Milne,low
+2015,Subramaniam Badrinath,Royal Challengers Bengaluru,0.3,Batter,,,,S Badrinath,low
+2015,Jalaj Saxena,Royal Challengers Bengaluru,0.1,All-Rounder,,,,Jalaj S Saxena,low
+2015,Shishir Bhavane,Royal Challengers Bengaluru,0.1,Batter,,,,,none
+2015,Kevin Pietersen,Sunrisers Hyderabad,2.0,Batter,,,,KP Pietersen,low
+2015,Laxmi Ratan Shukla,Sunrisers Hyderabad,0.3,All-Rounder,,,,LR Shukla,low
+2015,Prasanth Padmanabhan,Sunrisers Hyderabad,0.1,All-Rounder,,,,,none
+2015,Siddarth Kaul,Sunrisers Hyderabad,0.1,Bowler,,,,S Kaul,low
+2016,Joel Paris,Delhi Capitals,0.3,Bowler,,,,,none
+2016,Chama Milind,Delhi Capitals,0.1,Bowler,,,,,none
+2016,Pratyush Singh,Delhi Capitals,0.1,All-Rounder,,,,,ambiguous
+2016,Mahipal Lomror,Delhi Capitals,0.1,All-Rounder,,,,MK Lomror,low
+2016,Syed Khaleel Ahmed,Delhi Capitals,0.1,All-Rounder,,,,,ambiguous
+2016,Akhil Arvind Herwadkar,Delhi Capitals,0.1,All-Rounder,,,,,none
+2016,Pawan Suyal,Delhi Capitals,0.1,Bowler,,,,P Suyal,low
+2016,Andrew Tye,Gujarat Lions,0.5,All-Rounder,,,,AJ Tye,low
+2016,Jaydev Shah,Gujarat Lions,0.2,All-Rounder,,,,,none
+2016,Amit Mishra,Gujarat Lions,0.1,Bowler,,,,A Mishra,low
+2016,Umang Sharma,Gujarat Lions,0.1,Batter,,,,,none
+2016,Paras Dogra,Gujarat Lions,0.1,Batter,,,,P Dogra,low
+2016,Armaan Jaffer,Punjab Kings,0.1,Batter,,,,,none
+2016,Manan Ajay Sharma,Kolkata Knight Riders,0.1,All-Rounder,,,,,ambiguous
+2016,Nathu Singh,Mumbai Indians,3.2,Bowler,,,,NB Singh,low
+2016,Kishore Pramod Kamath,Mumbai Indians,1.4,All-Rounder,,,,,none
+2016,Deepak Punia,Mumbai Indians,0.1,All-Rounder,,,,,none
+2016,Jitesh Sharma,Mumbai Indians,0.1,Wicketkeeper,,,,,ambiguous
+2016,Ishwar Chandra Pandey,Rising Pune Supergiant,0.2,Bowler,,,,IC Pandey,low
+2016,Jaskaran Singh,Rising Pune Supergiant,0.1,Bowler,,,,Jaskaran Singh,low
+2016,Baba Aparajith,Rising Pune Supergiant,0.1,All-Rounder,,,,,none
+2016,Ankush Bains,Rising Pune Supergiant,0.1,Wicketkeeper,,,,,none
+2016,Samuel Badree,Royal Challengers Bengaluru,0.5,Bowler,,,,S Badree,low
+2016,Praveen Dubey,Royal Challengers Bengaluru,0.35,All-Rounder,,,,P Dubey,low
+2016,Vikramjeet Malik,Royal Challengers Bengaluru,0.2,Bowler,,,,VS Malik,low
+2016,Akshay Karnewar,Royal Challengers Bengaluru,0.1,All-Rounder,,,,,none
+2016,Iqbal Abdullah,Royal Challengers Bengaluru,0.1,All-Rounder,,,,,none
+2016,Vikas Tokas,Royal Challengers Bengaluru,0.1,Bowler,,,,,none
+2016,Vijay Shankar,Sunrisers Hyderabad,0.35,All-Rounder,,,,V Shankar,low
+2016,Abhimanyu Mithun,Sunrisers Hyderabad,0.3,Bowler,,,,A Mithun,low
+2016,Tirumalasetti Suman,Sunrisers Hyderabad,0.1,Batter,,,,TL Suman,low
+2017,M. Ashwin,Delhi Capitals,1.0,Bowler,,,,M Ashwin,low
+2017,Ankeet Bawane,Delhi Capitals,0.1,Batter,,,,,none
+2017,Navdeep Saini,Delhi Capitals,0.1,Bowler,,,,,ambiguous
+2017,Shashank Singh,Delhi Capitals,0.1,All-Rounder,,,,,ambiguous
+2017,Shubam Agrawal,Gujarat Lions,0.1,All-Rounder,,,,,none
+2017,Chirag Suri,Gujarat Lions,0.1,Batter,,,,,none
+2017,Pratham Singh,Gujarat Lions,0.1,All-Rounder,,,,,ambiguous
+2017,Shelley Shaurya,Gujarat Lions,0.1,Bowler,,,,,none
+2017,Darren Sammy,Punjab Kings,0.3,All-Rounder,,,,DJG Sammy,low
+2017,Rinku Singh,Punjab Kings,0.1,Batter,,,,,ambiguous
+2017,Rishi Dhawan,Kolkata Knight Riders,0.55,All-Rounder,,,,R Dhawan,low
+2017,Rovman Powell,Kolkata Knight Riders,0.3,All-Rounder,,,,R Powell,low
+2017,Sayan Ghosh,Kolkata Knight Riders,0.1,Bowler,,,,,none
+2017,R. Sanjay Yadav,Kolkata Knight Riders,0.1,All-Rounder,,,,R Sanjay Yadav,low
+2017,Krishnappa Gowtham,Mumbai Indians,2.0,All-Rounder,,,,K Gowtham,low
+2017,Asela Gunarathna,Mumbai Indians,0.3,Batter,,,,,none
+2017,Nicolas Pooran,Mumbai Indians,0.3,Wicketkeeper,,,,N Pooran,low
+2017,Kulwant Khejroliya,Mumbai Indians,0.1,Bowler,,,,K Khejroliya,low
+2017,Saurabh Kumar,Rising Pune Supergiant,0.1,Bowler,,,,,ambiguous
+2017,Milind Tandon,Rising Pune Supergiant,0.1,All-Rounder,,,,,none
+2017,Praveen Dubey,Royal Challengers Bengaluru,0.1,All-Rounder,,,,P Dubey,low
+2017,Rashid Khan Arman,Sunrisers Hyderabad,4.0,Bowler,,,,,none
+2017,Eklavya Dwivedi,Sunrisers Hyderabad,0.75,Wicketkeeper,,,,ER Dwivedi,low
+2017,Ben Laughlin,Sunrisers Hyderabad,0.3,Bowler,,,,B Laughlin,low
+2017,Pravin Tambe,Sunrisers Hyderabad,0.1,Bowler,,,,PV Tambe,low
+2017,Tanmay Agarwal,Sunrisers Hyderabad,0.1,Batter,,,,,none
+2018,Mitchell Santner,Chennai Super Kings,0.5,All-Rounder,,,,MJ Santner,low
+2018,Asif K M,Chennai Super Kings,0.4,Bowler,,,,,none
+2018,N Jagadeesan,Chennai Super Kings,0.2,Wicketkeeper,,,,N Jagadeesan,low
+2018,Kanishk Seth,Chennai Super Kings,0.2,All-Rounder,,,,,none
+2018,Monu Singh,Chennai Super Kings,0.2,Bowler,,,,Mandeep Singh,low
+2018,Chaitanya Bishnoi,Chennai Super Kings,0.2,All-Rounder,,,,,none
+2018,Kagiso Rabada,Delhi Capitals,4.2,Bowler,,,,K Rabada,low
+2018,Gurkeerat Singh Mann,Delhi Capitals,0.75,All-Rounder,,,,,none
+2018,Jayant Yadav,Delhi Capitals,0.5,All-Rounder,,,,J Yadav,low
+2018,Manjot Kalra,Delhi Capitals,0.2,Batter,,,,,none
+2018,Sayan Ghosh,Delhi Capitals,0.2,Bowler,,,,,none
+2018,Mujeeb Zadran,Punjab Kings,4.0,Bowler,,,,,none
+2018,Ben Dwarshuis,Punjab Kings,1.4,Bowler,,,,,none
+2018,Manzoor Dar,Punjab Kings,0.2,All-Rounder,,,,,none
+2018,Pardeep Sahu,Punjab Kings,0.2,Bowler,,,,P Sahu,low
+2018,Mayank Dagar,Punjab Kings,0.2,All-Rounder,,,,Mayank Dagar,low
+2018,Mitchell Starc,Kolkata Knight Riders,9.4,Bowler,,,,MA Starc,low
+2018,Kamlesh Nagarkoti,Kolkata Knight Riders,3.2,All-Rounder,,,,KL Nagarkoti,low
+2018,Cameron Delport,Kolkata Knight Riders,0.3,All-Rounder,,,,,none
+2018,Javon Searless,Kolkata Knight Riders,0.3,All-Rounder,,,,,none
+2018,Apoorv Vijay Wankhade,Kolkata Knight Riders,0.2,Batter,,,,,none
+2018,Ishank Jaggi,Kolkata Knight Riders,0.2,Batter,,,,IR Jaggi,low
+2018,Pat Cummins,Mumbai Indians,5.4,Bowler,,,,PJ Cummins,low
+2018,Rahul Chahar,Mumbai Indians,1.9,Bowler,,,,RD Chahar,low
+2018,Jason Behrendorff,Mumbai Indians,1.5,Bowler,,,,JP Behrendorff,low
+2018,Saurabh Tiwary,Mumbai Indians,0.8,Batter,,,,SS Tiwary,low
+2018,Tajinder Dhillon,Mumbai Indians,0.55,All-Rounder,,,,,none
+2018,Akila Dhananjaya,Mumbai Indians,0.5,Bowler,,,,,none
+2018,Nidheesh M D Dinesan,Mumbai Indians,0.2,Bowler,,,,,none
+2018,Aditya Tare,Mumbai Indians,0.2,Wicketkeeper,,,,AP Tare,low
+2018,Siddhesh Dinesh Lad,Mumbai Indians,0.2,Batter,,,,SD Lad,low
+2018,Sharad Lumba,Mumbai Indians,0.2,Batter,,,,,none
+2018,Anukul Roy,Mumbai Indians,0.2,All-Rounder,,,,AS Roy,low
+2018,Mohsin Khan,Mumbai Indians,0.2,Bowler,,,,,ambiguous
+2018,Zahir Khan Pakteen,Rajasthan Royals,0.6,Bowler,,,,,none
+2018,Dushmantha Chameera,Rajasthan Royals,0.5,Bowler,,,,PVD Chameera,low
+2018,Aryaman Vikram Birla,Rajasthan Royals,0.3,All-Rounder,,,,UA Birla,low
+2018,Midhun S,Rajasthan Royals,0.2,All-Rounder,,,,,none
+2018,Jatin Saxena,Rajasthan Royals,0.2,All-Rounder,,,,Jalaj S Saxena,low
+2018,M.S. Washington Sundar,Royal Challengers Bengaluru,3.2,All-Rounder,,,,,none
+2018,Navdeep Saini,Royal Challengers Bengaluru,3.0,Bowler,,,,,ambiguous
+2018,Nathan Coulter-Nile,Royal Challengers Bengaluru,2.2,Bowler,,,,NM Coulter-Nile,low
+2018,Aniket Choudhary,Royal Challengers Bengaluru,0.3,Bowler,,,,A Choudhary,low
+2018,Pavan Deshpande,Royal Challengers Bengaluru,0.2,All-Rounder,,,,,none
+2018,Anirudha Ashok Joshi,Royal Challengers Bengaluru,0.2,All-Rounder,,,,,none
+2018,Rashid Khan Arman,Sunrisers Hyderabad,9.0,Bowler,,,,,none
+2018,Syed Khaleel Ahmed,Sunrisers Hyderabad,3.0,Bowler,,,,,ambiguous
+2018,T Natarajan,Sunrisers Hyderabad,0.4,Bowler,,,,T Natarajan,low
+2018,Sachin Baby,Sunrisers Hyderabad,0.2,Batter,,,,Sachin Baby,low
+2018,Bipul Sharma,Sunrisers Hyderabad,0.2,All-Rounder,,,,,ambiguous
+2018,Tanmay Agarwal,Sunrisers Hyderabad,0.2,Batter,,,,,none
+2019,Ruturaj Gaikwad,Chennai Super Kings,0.2,Batter,,,,RD Gaikwad,low
+2019,Jalaj Saxena,Delhi Capitals,0.2,All-Rounder,,,,Jalaj S Saxena,low
+2019,Ankush Bains,Delhi Capitals,0.2,Wicketkeeper,,,,,none
+2019,Nathu Singh,Delhi Capitals,0.2,Bowler,,,,NB Singh,low
+2019,Bandaru Ayyappa,Delhi Capitals,0.2,Bowler,,,,,none
+2019,Varun Chakaravarthy,Punjab Kings,8.4,All-Rounder,,,,,none
+2019,Moises Henriques,Punjab Kings,1.0,All-Rounder,,,,MC Henriques,low
+2019,Hardus Viljoen,Punjab Kings,0.75,Bowler,,,,,none
+2019,Darshan Nalkande,Punjab Kings,0.3,All-Rounder,,,,DG Nalkande,low
+2019,Agnivesh Ayachi,Punjab Kings,0.2,All-Rounder,,,,,none
+2019,Shrikant Mundhe,Kolkata Knight Riders,0.2,All-Rounder,,,,SS Mundhe,low
+2019,Prithvi Raj Yarra,Kolkata Knight Riders,0.2,Bowler,,,,,none
+2019,Anrich Nortje,Kolkata Knight Riders,0.2,Bowler,,,,A Nortje,low
+2019,Anmolpreet Singh,Mumbai Indians,0.8,Batter,,,,,ambiguous
+2019,Pankaj Jaswal,Mumbai Indians,0.2,All-Rounder,,,,,none
+2019,Rasikh Dar,Mumbai Indians,0.2,Bowler,,,,,none
+2019,Shashank Singh,Rajasthan Royals,0.3,All-Rounder,,,,,ambiguous
+2019,Manan Vohra,Rajasthan Royals,0.2,Batter,,,,M Vohra,low
+2019,Shubham Ranjane,Rajasthan Royals,0.2,All-Rounder,,,,,none
+2019,Himmat Singh,Royal Challengers Bengaluru,0.65,Batter,,,,,ambiguous
+2019,Gurkeerat Singh Mann,Royal Challengers Bengaluru,0.5,All-Rounder,,,,,none
+2019,Devdutt Padikkal,Royal Challengers Bengaluru,0.2,Batter,,,,D Padikkal,low
+2019,Milind Kumar,Royal Challengers Bengaluru,0.2,All-Rounder,,,,,ambiguous
+2020,R. Sai Kishore,Chennai Super Kings,0.2,Bowler,,,,R Sai Kishore,low
+2020,Jason Roy,Delhi Capitals,1.5,Batter,,,,JJ Roy,low
+2020,Chris Woakes,Delhi Capitals,1.5,All-Rounder,,,,CR Woakes,low
+2020,Lalit Yadav,Delhi Capitals,0.2,All-Rounder,,,,Lalit Yadav,low
+2020,Tajinder Dhillon,Punjab Kings,0.2,All-Rounder,,,,,none
+2020,Ishan Porel,Punjab Kings,0.2,Bowler,,,,IC Porel,low
+2020,Varun Chakaravarthy,Kolkata Knight Riders,4.0,All-Rounder,,,,,none
+2020,Pravin Tambe,Kolkata Knight Riders,0.2,Bowler,,,,PV Tambe,low
+2020,M Siddharth,Kolkata Knight Riders,0.2,Bowler,,,,M Siddharth,low
+2020,Chris Lynn,Mumbai Indians,2.0,Batter,,,,CA Lynn,low
+2020,Digvijay Deshmukh,Mumbai Indians,0.2,All-Rounder,,,,,none
+2020,Prince Balwant Rai Singh,Mumbai Indians,0.2,All-Rounder,,,,,ambiguous
+2020,Mohsin Khan,Mumbai Indians,0.2,Bowler,,,,,ambiguous
+2020,Anuj Rawat,Rajasthan Royals,0.8,Wicketkeeper,,,,Anuj Rawat,low
+2020,David Miller,Rajasthan Royals,0.75,Batter,,,,DA Miller,low
+2020,Oshane Thomas,Rajasthan Royals,0.5,Bowler,,,,O Thomas,low
+2020,Anirudha Ashok Joshi,Rajasthan Royals,0.2,All-Rounder,,,,,none
+2020,Akash Singh,Rajasthan Royals,0.2,Bowler,,,,,ambiguous
+2020,Kane Richardson,Royal Challengers Bengaluru,4.0,Bowler,,,,KW Richardson,low
+2020,Shahbaz Ahamad,Royal Challengers Bengaluru,0.2,Wicketkeeper,,,,,none
+2020,Pavan Deshpande,Royal Challengers Bengaluru,0.2,All-Rounder,,,,,none
+2020,Virat Singh,Sunrisers Hyderabad,1.9,Batter,,,,,ambiguous
+2020,Fabian Allen,Sunrisers Hyderabad,0.5,All-Rounder,,,,,ambiguous
+2020,Sandeep Bavanaka,Sunrisers Hyderabad,0.2,All-Rounder,,,,,none
+2020,Sanjay Yadav,Sunrisers Hyderabad,0.2,All-Rounder,,,,,ambiguous
+2021,Krishnappa Gowtham,Chennai Super Kings,9.25,All-Rounder,,,,K Gowtham,low
+2021,Cheteshwar Pujara,Chennai Super Kings,0.5,Batter,,,,CA Pujara,low
+2021,K.Bhagath Varma,Chennai Super Kings,0.2,All-Rounder,,,,,none
+2021,C Hari Nishaanth,Chennai Super Kings,0.2,Batter,,,,,none
+2021,M. Harisankar Reddy,Chennai Super Kings,0.2,Bowler,,,,,none
+2021,Sam Billings,Delhi Capitals,2.0,Wicketkeeper,,,,SW Billings,low
+2021,Umesh Yadav,Delhi Capitals,1.0,Bowler,,,,UT Yadav,low
+2021,Ripal Patel,Delhi Capitals,0.2,All-Rounder,,,,,ambiguous
+2021,Vishnu Vinod,Delhi Capitals,0.2,Wicketkeeper,,,,Vishnu Vinod,low
+2021,M Siddharth,Delhi Capitals,0.2,Bowler,,,,M Siddharth,low
+2021,Ben Cutting,Kolkata Knight Riders,0.75,All-Rounder,,,,BCJ Cutting,low
+2021,Karun Nair,Kolkata Knight Riders,0.5,Batter,,,,KK Nair,low
+2021,Pawan Negi,Kolkata Knight Riders,0.5,All-Rounder,,,,P Negi,low
+2021,Sheldon Jackson,Kolkata Knight Riders,0.2,Wicketkeeper,,,,SP Jackson,low
+2021,Vaibhav Arora,Kolkata Knight Riders,0.2,Bowler,,,,VG Arora,low
+2021,Yudhvir Charak,Mumbai Indians,0.2,All-Rounder,,,,,none
+2021,Arjun Tendulkar,Mumbai Indians,0.2,All-Rounder,,,,Arjun Tendulkar,low
+2021,Shahrukh Khan,Punjab Kings,5.25,All-Rounder,,,,,ambiguous
+2021,Saurabh Kumar,Punjab Kings,0.2,All-Rounder,,,,,ambiguous
+2021,Utkarsh Singh,Punjab Kings,0.2,All-Rounder,,,,,none
+2021,K.C Cariappa,Rajasthan Royals,0.2,Bowler,,,,KC Cariappa,low
+2021,Mohammed Azharudeen,Royal Challengers Bengaluru,0.2,Wicketkeeper,,,,,none
+2021,Suyash Prabhudesai,Royal Challengers Bengaluru,0.2,All-Rounder,,,,,none
+2021,Mujeeb Zadran,Sunrisers Hyderabad,1.5,Bowler,,,,,none
+2022,Deepak Chahar,Chennai Super Kings,14.0,Bowler,Indian,,,,ambiguous
+2022,C.Hari Nishaanth,Chennai Super Kings,0.2,Batter,Indian,,,,none
+2022,K.M. Asif,Chennai Super Kings,0.2,Bowler,Indian,,,KM Asif,low
+2022,Rajvardhan Hangargekar,Chennai Super Kings,1.5,All-Rounder,Indian,,,RS Hangargekar,low
+2022,Subhranshu Senapati,Chennai Super Kings,0.2,Batter,Indian,,,,none
+2022,K.Bhagath Varma,Chennai Super Kings,0.2,All-Rounder,Indian,,,,none
+2022,Ashwin Hebbar,Delhi Capitals,0.2,Batter,Indian,,,,none
+2022,Syed Khaleel Ahmed,Delhi Capitals,5.25,Bowler,Indian,,,,ambiguous
+2022,Lungisani Ngidi,Delhi Capitals,0.5,Bowler,Overseas,,,L Ngidi,low
+2022,Yash Dhull,Delhi Capitals,0.5,All-Rounder,Indian,,,YV Dhull,low
+2022,Vicky Ostwal,Delhi Capitals,0.2,All-Rounder,Indian,,,,none
+2022,Ripal Patel,Delhi Capitals,0.2,All-Rounder,Indian,,,,ambiguous
+2022,Pravin Dubey,Delhi Capitals,0.5,All-Rounder,Indian,,,P Dubey,low
+2022,Jason Roy,Gujarat Titans,2.0,Batter,Overseas,,,JJ Roy,low
+2022,Abhinav Sadarangani,Gujarat Titans,2.6,Batter,Indian,,,,none
+2022,Noor Ahmad,Gujarat Titans,0.3,Bowler,Overseas,,,Noor Ahmad,low
+2022,Dominic Drakes,Gujarat Titans,1.1,All-Rounder,Overseas,,,,none
+2022,Jayant Yadav,Gujarat Titans,1.7,All-Rounder,Indian,,,J Yadav,low
+2022,Gurkeerat Singh,Gujarat Titans,0.5,All-Rounder,Indian,,,,ambiguous
+2022,Mohammad Nabi,Kolkata Knight Riders,1.0,All-Rounder,Overseas,,,Mohammad Nabi,low
+2022,Alex Hales,Kolkata Knight Riders,1.5,Batter,Overseas,,,AD Hales,low
+2022,Rasikh Dar,Kolkata Knight Riders,0.2,Bowler,Indian,,,,none
+2022,Chamika Karunaratne,Kolkata Knight Riders,0.5,All-Rounder,Overseas,,,,none
+2022,Ramesh Kumar,Kolkata Knight Riders,0.2,Batter,Indian,,,R Vinay Kumar,low
+2022,Pratham Singh,Kolkata Knight Riders,0.2,Batter,Indian,,,,ambiguous
+2022,Ashok Sharma,Kolkata Knight Riders,0.55,Bowler,Indian,,,,ambiguous
+2022,Mark Wood,Lucknow Super Giants,7.5,Bowler,Overseas,,,MA Wood,low
+2022,Ankit Singh Rajpoot,Lucknow Super Giants,0.5,Bowler,Indian,,,AS Rajpoot,low
+2022,Shahbaz Nadeem,Lucknow Super Giants,0.5,Bowler,Indian,,,S Nadeem,low
+2022,Mayank Yadav,Lucknow Super Giants,0.2,Bowler,Indian,,,MP Yadav,low
+2022,Kyle Mayers,Lucknow Super Giants,0.5,All-Rounder,Overseas,,,KR Mayers,low
+2022,N. Tilak Varma,Mumbai Indians,1.7,All-Rounder,Indian,,,,none
+2022,Sanjay Yadav,Mumbai Indians,0.5,All-Rounder,Indian,,,,ambiguous
+2022,Jofra Archer,Mumbai Indians,8.0,All-Rounder,Overseas,,,JC Archer,low
+2022,Aryan Juyal,Mumbai Indians,0.2,Wicketkeeper,Indian,,,,none
+2022,Rahul Buddhi,Mumbai Indians,0.2,Batter,Indian,,,,none
+2022,Mohd. Arshad Khan,Mumbai Indians,0.2,All-Rounder,Indian,,,,ambiguous
+2022,Arjun Tendulkar,Mumbai Indians,0.3,All-Rounder,Indian,,,Arjun Tendulkar,low
+2022,Ishan Porel,Punjab Kings,0.25,Bowler,Indian,,,IC Porel,low
+2022,Atharva Taide,Punjab Kings,0.2,All-Rounder,Indian,,,Atharva Taide,low
+2022,Benny Howell,Punjab Kings,0.4,All-Rounder,Overseas,,,,none
+2022,Writtick Chatterjee,Punjab Kings,0.2,All-Rounder,Indian,,,,none
+2022,Baltej Dhanda,Punjab Kings,0.2,Bowler,Indian,,,,none
+2022,Ansh Patel,Punjab Kings,0.2,All-Rounder,Indian,,,,ambiguous
+2022,K.C Cariappa,Rajasthan Royals,0.3,Bowler,Indian,,,KC Cariappa,low
+2022,Rassie Van Der Dussen,Rajasthan Royals,1.0,Batter,Overseas,,,,none
+2022,Dhruv Jurel,Rajasthan Royals,0.2,Wicketkeeper,Indian,,,Dhruv Jurel,low
+2022,Tejas Baroka,Rajasthan Royals,0.2,Bowler,Indian,,,Tejas Baroka,low
+2022,Kuldip Yadav,Rajasthan Royals,0.2,Bowler,Indian,,,,ambiguous
+2022,Shubham Garhwal,Rajasthan Royals,0.2,All-Rounder,Indian,,,,none
+2022,Anunay Singh,Rajasthan Royals,0.2,All-Rounder,Indian,,,,ambiguous
+2022,Wanindu Hasaranga,Royal Challengers Bengaluru,10.75,All-Rounder,Overseas,,,,none
+2022,Shahbaz Ahamad,Royal Challengers Bengaluru,2.4,All-Rounder,Indian,,,,none
+2022,Karn Sharma,Royal Challengers Bengaluru,0.5,Bowler,Indian,,,,ambiguous
+2022,Finn Allen,Royal Challengers Bengaluru,0.8,Batter,Overseas,,,,ambiguous
+2022,Jason Behrendorff,Royal Challengers Bengaluru,0.75,Bowler,Overseas,,,JP Behrendorff,low
+2022,Luvnith Sisodia,Royal Challengers Bengaluru,0.2,Wicketkeeper,Indian,,,,none
+2022,Chama Milind,Royal Challengers Bengaluru,0.25,Bowler,Indian,,,,none
+2022,Aneeshwar Gautam,Royal Challengers Bengaluru,0.2,All-Rounder,Indian,,,,none
+2022,Vishnu Vinod,Sunrisers Hyderabad,0.5,Wicketkeeper,Indian,,,Vishnu Vinod,low
+2022,Glenn Phillips,Sunrisers Hyderabad,1.5,Wicketkeeper,Overseas,,,GD Phillips,low
+2022,R Samarth,Sunrisers Hyderabad,0.2,Batter,Indian,,,,none
+2022,Saurabh Dubey,Sunrisers Hyderabad,0.2,Bowler,Indian,,,SB Dubey,low
+2023,Bhagath Varma,Chennai Super Kings,0.2,All-Rounder,Indian,,,,none
+2023,Kyle Jamieson,Chennai Super Kings,1.0,Bowler,Overseas,,,KA Jamieson,low
+2023,Ajay Mandal,Chennai Super Kings,0.2,All-Rounder,Indian,,,,none
+2023,Nishant Sindhu,Chennai Super Kings,0.6,All-Rounder,Indian,,,,none
+2023,Shaik Rasheed,Chennai Super Kings,0.2,Batter,Indian,,,SK Rasheed,low
+2023,Shivam Mavi,Gujarat Titans,6.0,Bowler,Indian,,,Shivam Mavi,low
+2023,K.S. Bharat,Gujarat Titans,1.2,Wicketkeeper,Indian,,,KS Bharat,low
+2023,Urvil Patel,Gujarat Titans,0.2,Wicketkeeper,Indian,,,Urvil Patel,low
+2023,Kane Williamson,Gujarat Titans,2.0,Batter,Overseas,,,KS Williamson,low
+2023,Odean Smith,Gujarat Titans,0.5,All-Rounder,Overseas,,,OF Smith,low
+2023,Shakib Al Hasan,Kolkata Knight Riders,1.5,All-Rounder,Overseas,,,Shakib Al Hasan,low
+2023,Daniel Sams,Lucknow Super Giants,0.75,All-Rounder,Overseas,,,DR Sams,low
+2023,Yudhvir Charak,Lucknow Super Giants,0.2,All-Rounder,Indian,,,,none
+2023,Jhye Richardson,Mumbai Indians,1.5,Bowler,Overseas,,,JA Richardson,low
+2023,Shams Mulani,Mumbai Indians,0.2,All-Rounder,Indian,,,SZ Mulani,low
+2023,Harpreet Bhatia,Punjab Kings,0.4,Batter,Indian,,,,none
+2023,Vidwath Kaverappa,Punjab Kings,0.2,Bowler,Indian,,,V Kaverappa,low
+2023,Abdul P A,Rajasthan Royals,0.2,All-Rounder,Indian,,,,none
+2023,Akash Vashisht,Rajasthan Royals,0.2,All-Rounder,Indian,,,,none
+2023,Donovan Ferreira,Rajasthan Royals,0.5,Wicketkeeper,Overseas,,,D Ferreira,low
+2023,Kunal Rathore,Rajasthan Royals,0.2,Wicketkeeper,Indian,,,KS Rathore,low
+2023,Sonu Yadav,Royal Challengers Bengaluru,0.2,All-Rounder,Indian,,,,ambiguous
+2023,Avinash Singh,Royal Challengers Bengaluru,0.6,Bowler,Indian,,,,ambiguous
+2023,Manoj Bhandage,Royal Challengers Bengaluru,0.2,All-Rounder,Indian,,,MS Bhandage,low
+2023,Will Jacks,Royal Challengers Bengaluru,3.2,Batter,Overseas,,,WG Jacks,low
+2023,Rajan Kumar,Royal Challengers Bengaluru,0.7,Bowler,Indian,,,R Vinay Kumar,low
+2023,Samarth Vyas,Sunrisers Hyderabad,0.2,All-Rounder,Indian,,,,none
+2023,Upendra Singh Yadav,Sunrisers Hyderabad,0.25,Wicketkeeper,Indian,,,UT Yadav,low
+2024,Avanish Rao Aravelly,Chennai Super Kings,0.2,Wicketkeeper,Indian,,,,none
+2024,Swastik Chhikara,Delhi Capitals,0.2,Batter,Indian,,,,none
+2024,Rasikh Dar,Delhi Capitals,0.2,Bowler,Indian,,,,none
+2024,Harry Brook,Delhi Capitals,4.0,Batter,Overseas,,,HC Brook,low
+2024,Robin Minz,Gujarat Titans,3.6,Wicketkeeper,Indian,,,R Minz,low
+2024,Sushant Mishra,Gujarat Titans,2.2,Bowler,Indian,,,,none
+2024,Mujeeb Rahman,Kolkata Knight Riders,2.0,Bowler,Overseas,,,,ambiguous
+2024,Gus Atkinson,Kolkata Knight Riders,1.0,Bowler,Overseas,,,,none
+2024,Sherfane Rutherford,Kolkata Knight Riders,1.5,Batter,Overseas,,,SE Rutherford,low
+2024,Ramandeep Singh,Kolkata Knight Riders,0.2,All-Rounder,Indian,,,,ambiguous
+2024,K.S. Bharat,Kolkata Knight Riders,0.5,Wicketkeeper,Indian,,,KS Bharat,low
+2024,Chetan Sakariya,Kolkata Knight Riders,0.5,Bowler,Indian,,,C Sakariya,low
+2024,Sakib Hussain,Kolkata Knight Riders,0.2,Bowler,Indian,,,Sakib Hussain,low
+2024,David Willey,Lucknow Super Giants,2.0,All-Rounder,Overseas,,,DJ Willey,low
+2024,Shivam Mavi,Lucknow Super Giants,6.4,Bowler,Indian,,,Shivam Mavi,low
+2024,Dilshan Madushanka,Mumbai Indians,4.6,Bowler,Overseas,,,D Madushanka,low
+2024,Shivalik Sharma,Mumbai Indians,0.2,All-Rounder,Indian,,,,ambiguous
+2024,Chris Woakes,Punjab Kings,4.2,All-Rounder,Overseas,,,CR Woakes,low
+2024,Tanay Thyagarajann,Punjab Kings,0.2,All-Rounder,Indian,,,,none
+2024,Vishwanath Pratap Singh,Punjab Kings,0.2,All-Rounder,Indian,,,,ambiguous
+2024,Shashank Singh,Punjab Kings,0.2,Batter,Indian,,,,ambiguous
+2024,Prince Choudhary,Punjab Kings,0.2,Bowler,Indian,,,,none
+2024,Abid Mushtaq,Rajasthan Royals,0.2,All-Rounder,Indian,,,,none
+2024,Tom Curran,Royal Challengers Bengaluru,1.5,All-Rounder,Overseas,,,TK Curran,low
+2024,Saurav Chuahan,Royal Challengers Bengaluru,0.2,Batter,Indian,,,,none
+2024,Jhathavedh Subramanyan,Sunrisers Hyderabad,0.2,Bowler,Indian,,,,none
+2024,Wanindu Hasaranga,Sunrisers Hyderabad,1.5,All-Rounder,Overseas,,,,none
+2025,Syed Khaleel Ahmed,Chennai Super Kings,4.8,,Indian,2.0,Capped,,ambiguous
+2025,Gurjapneet Singh,Chennai Super Kings,2.2,,Indian,0.3,Uncapped,,ambiguous
+2025,Vansh Bedi,Chennai Super Kings,0.55,,Indian,0.3,Uncapped,,none
+2025,Andre Siddarth,Chennai Super Kings,0.3,,Indian,0.3,Uncapped,,none
+2025,Shreyas Gopal,Chennai Super Kings,0.3,,Indian,0.3,Uncapped,S Gopal,low
+2025,Ramakrishna Ghosh,Chennai Super Kings,0.3,,Indian,0.3,Uncapped,,none
+2025,Kamlesh Nagarkoti,Chennai Super Kings,0.3,,Indian,0.3,Uncapped,KL Nagarkoti,low
+2025,Harry Brook,Delhi Capitals,6.25,,Overseas,2.0,Capped,HC Brook,low
+2025,Tripurana Vijay,Delhi Capitals,0.3,,Indian,0.3,Uncapped,,none
+2025,Manvanth Kumar L,Delhi Capitals,0.3,,Indian,0.3,Uncapped,,none
+2025,Ajay Mandal,Delhi Capitals,0.3,,Indian,0.3,Uncapped,,none
+2025,Darshan Nalkande,Delhi Capitals,0.3,,Indian,0.3,Uncapped,DG Nalkande,low
+2025,Glenn Phillips,Gujarat Titans,2.0,,Overseas,2.0,Capped,GD Phillips,low
+2025,Mahipal Lomror,Gujarat Titans,1.7,,Indian,0.5,Uncapped,MK Lomror,low
+2025,Gurnoor Singh Brar,Gujarat Titans,1.3,,Indian,0.3,Uncapped,Gurnoor Brar,low
+2025,Jayant Yadav,Gujarat Titans,0.75,,Indian,0.75,Capped,J Yadav,low
+2025,Kumar Kushagra,Gujarat Titans,0.65,,Indian,0.3,Uncapped,Kumar Kushagra,low
+2025,Manav Suthar,Gujarat Titans,0.3,,Indian,0.3,Uncapped,MJ Suthar,low
+2025,Anuj Rawat,Gujarat Titans,0.3,,Indian,0.3,Uncapped,Anuj Rawat,low
+2025,Nishant Sindhu,Gujarat Titans,0.3,,Indian,0.3,Uncapped,,none
+2025,Umran Malik,Kolkata Knight Riders,0.75,,Indian,0.75,Capped,Umran Malik,low
+2025,Luvnith Sisodia,Kolkata Knight Riders,0.3,,Indian,0.3,Uncapped,,none
+2025,Mayank Markande,Kolkata Knight Riders,0.3,,Indian,0.3,Uncapped,M Markande,low
+2025,Shahbaz Ahamad,Lucknow Super Giants,2.4,,Indian,1.0,Capped,,none
+2025,Shamar Joseph,Lucknow Super Giants,0.75,,Overseas,0.75,Capped,,ambiguous
+2025,Arshin Kulkarni,Lucknow Super Giants,0.3,,Indian,0.3,Uncapped,AA Kulkarni,low
+2025,Rajvardhan Hangargekar,Lucknow Super Giants,0.3,,Indian,0.3,Uncapped,RS Hangargekar,low
+2025,Yuvraj Chaudhary,Lucknow Super Giants,0.3,,Indian,0.3,Uncapped,,none
+2025,Prince Yadav,Lucknow Super Giants,0.3,,Indian,0.3,Uncapped,,ambiguous
+2025,Digvesh Singh,Lucknow Super Giants,0.3,,Indian,0.3,Uncapped,,none
+2025,Himmat Singh,Lucknow Super Giants,0.3,,Indian,0.3,Uncapped,,ambiguous
+2025,Aryan Juyal,Lucknow Super Giants,0.3,,Indian,0.3,Uncapped,,none
+2025,Allah Ghazanfar,Mumbai Indians,4.8,,Overseas,0.75,Capped,AM Ghazanfar,low
+2025,Lizaad Williams,Mumbai Indians,0.75,,Overseas,0.75,Capped,LB Williams,low
+2025,Arjun Tendulkar,Mumbai Indians,0.3,,Indian,0.3,Uncapped,Arjun Tendulkar,low
+2025,Bevan John Jacobs,Mumbai Indians,0.3,,Overseas,0.3,Uncapped,,none
+2025,Venkata Satyanarayana Penmetsa,Mumbai Indians,0.3,,Indian,0.3,Uncapped,,none
+2025,Shrijith Krishnan,Mumbai Indians,0.3,,Indian,0.3,Uncapped,,none
+2025,Vyshak Vijaykumar,Punjab Kings,1.8,,Indian,0.3,Uncapped,,none
+2025,Aaron Hardie,Punjab Kings,1.25,,Overseas,1.25,Capped,,none
+2025,Vishnu Vinod,Punjab Kings,0.95,,Indian,0.3,Uncapped,Vishnu Vinod,low
+2025,Kuldeep Sen,Punjab Kings,0.8,,Indian,0.75,Capped,KR Sen,low
+2025,Pyla Avinash,Punjab Kings,0.3,,Indian,0.3,Uncapped,,none
+2025,Harnoor Pannu,Punjab Kings,0.3,,Indian,0.3,Uncapped,,none
+2025,Wanindu Hasaranga,Rajasthan Royals,5.25,,Overseas,2.0,Capped,,none
+2025,Yudhvir Charak,Rajasthan Royals,0.35,,Indian,0.3,Uncapped,,none
+2025,Ashok Sharma,Rajasthan Royals,0.3,,Indian,0.3,Uncapped,,ambiguous
+2025,Kumar Kartikeya Singh,Rajasthan Royals,0.3,,Indian,0.3,Uncapped,,ambiguous
+2025,Rasikh Dar,Royal Challengers Bengaluru,6.0,,Indian,0.3,Uncapped,,none
+2025,Swapnil Singh,Royal Challengers Bengaluru,0.5,,Overseas,0.3,Uncapped,,ambiguous
+2025,Mohit Rathee,Royal Challengers Bengaluru,0.3,,Indian,0.3,Uncapped,Mohit Rathee,low
+2025,Abhinandan Singh,Royal Challengers Bengaluru,0.3,,Indian,0.3,Uncapped,,ambiguous
+2025,Swastik Chhikara,Royal Challengers Bengaluru,0.3,,Indian,0.3,Uncapped,,none
+2025,Brydon Carse,Sunrisers Hyderabad,1.0,,Overseas,1.0,Capped,,none
+2025,Sachin Baby,Sunrisers Hyderabad,0.3,,Indian,0.3,Uncapped,Sachin Baby,low
+2026,Zak Foulkes,Chennai Super Kings,0.75,,Overseas,0.75,Capped,,none
+2026,Aman Khan,Chennai Super Kings,0.4,,Indian,0.3,Uncapped,,ambiguous
+2026,Auqib Dar,Delhi Capitals,8.4,,Indian,0.3,Uncapped,,none
+2026,Ben Duckett,Delhi Capitals,2.0,,Overseas,2.0,Capped,,none
+2026,Prithvi Shaw,Delhi Capitals,0.75,,Indian,0.75,Capped,PP Shaw,low
+2026,Tom Banton,Gujarat Titans,2.0,,Overseas,2.0,Capped,T Banton,low
+2026,Luke Wood,Gujarat Titans,0.75,,Overseas,0.75,Capped,L Wood,low
+2026,Prithviraj Yarra,Gujarat Titans,0.3,,Indian,0.3,Uncapped,,none
+2026,Matheesha Pathirana,Kolkata Knight Riders,18.0,,Overseas,2.0,Capped,M Pathirana,low
+2026,Mustafizur Rahman,Kolkata Knight Riders,9.2,,Overseas,2.0,Capped,,ambiguous
+2026,Tejasvi Singh,Kolkata Knight Riders,3.0,,Indian,0.3,Uncapped,,none
+2026,Rachin Ravindra,Kolkata Knight Riders,2.0,,Overseas,2.0,Capped,R Ravindra,low
+2026,Akash Deep,Kolkata Knight Riders,1.0,,Indian,1.0,Capped,Akash Deep,low
+2026,Rahul Tripathi,Kolkata Knight Riders,0.75,,Indian,0.75,Capped,RA Tripathi,low
+2026,Daksh Kamra,Kolkata Knight Riders,0.3,,Indian,0.3,Uncapped,,none
+2026,Sarthak Ranjan,Kolkata Knight Riders,0.3,,Indian,0.3,Uncapped,,none
+2026,Prashant Solanki,Kolkata Knight Riders,0.3,,Indian,0.3,Uncapped,PH Solanki,low
+2026,Josh Inglis,Lucknow Super Giants,8.6,,Overseas,2.0,Capped,JP Inglis,low
+2026,Akshat Raghuwanshi,Lucknow Super Giants,2.2,,Indian,0.3,Uncapped,,none
+2026,Wanindu Hasaranga,Lucknow Super Giants,2.0,,Overseas,2.0,Capped,,none
+2026,Naman Tiwari,Lucknow Super Giants,1.0,,Indian,0.3,Uncapped,,none
+2026,Mayank Rawat,Mumbai Indians,0.3,,Indian,0.3,Uncapped,M Rawat,low
+2026,Atharva Ankolekar,Mumbai Indians,0.3,,Indian,0.3,Uncapped,,none
+2026,Mohammad Izhar,Mumbai Indians,0.3,,Indian,0.3,Uncapped,,none
+2026,Ben Dwarshuis,Punjab Kings,4.4,,Overseas,1.0,Capped,,none
+2026,Vishal Nishad,Punjab Kings,0.3,,Indian,0.3,Uncapped,,none
+2026,Pravin Dubey,Punjab Kings,0.3,,Indian,0.3,Uncapped,P Dubey,low
+2026,Adam Milne,Rajasthan Royals,2.4,,Overseas,2.0,Capped,AF Milne,low
+2026,Ravi Singh,Rajasthan Royals,0.95,,Indian,0.3,Uncapped,,ambiguous
+2026,Sushant Mishra,Rajasthan Royals,0.9,,Indian,0.3,Uncapped,,none
+2026,Kuldeep Sen,Rajasthan Royals,0.75,,Indian,0.75,Capped,KR Sen,low
+2026,Aman Rao Perala,Rajasthan Royals,0.3,,Indian,0.3,Uncapped,,none
+2026,Vignesh Puthur,Rajasthan Royals,0.3,,Indian,0.3,Uncapped,V Puthur,low
+2026,Mangesh Yadav,Royal Challengers Bengaluru,5.2,,Indian,0.3,Uncapped,MP Yadav,low
+2026,Jordan Cox,Royal Challengers Bengaluru,0.75,,Overseas,0.75,Capped,,none
+2026,Kanishk Chouhan,Royal Challengers Bengaluru,0.3,,Indian,0.3,Uncapped,,none
+2026,Vihaan Malhotra,Royal Challengers Bengaluru,0.3,,Indian,0.3,Uncapped,,none
+2026,Vicky Ostwal,Royal Challengers Bengaluru,0.3,,Indian,0.3,Uncapped,,none
+2026,Satvik Deswal,Royal Challengers Bengaluru,0.3,,Indian,0.3,Uncapped,,none
+2026,Jack Edwards,Sunrisers Hyderabad,3.0,,Overseas,0.5,Uncapped,,none
+2026,Shivam Mavi,Sunrisers Hyderabad,0.75,,Indian,0.75,Capped,Shivam Mavi,low
+2026,Krains Fuletra,Sunrisers Hyderabad,0.3,,Indian,0.3,Uncapped,,none
+2026,Amit Kumar,Sunrisers Hyderabad,0.3,,Indian,0.3,Uncapped,Ashwani Kumar,low
+2026,Onkar Tarmale,Sunrisers Hyderabad,0.3,,Indian,0.3,Uncapped,,none

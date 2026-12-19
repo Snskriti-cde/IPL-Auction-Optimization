@@ -1,0 +1,97 @@
+pool,n,rep,method,legal,gap_pct,seconds,nodes
+real,40,0,ILP (scipy HiGHS),True,0.0,0.023688199988100678,
+real,40,0,Greedy + repair,True,0.0,0.09634369998821057,
+real,40,0,Branch & bound,True,0.0,0.006605700007639825,0.0
+real,40,0,Genetic algorithm,True,0.0,3.921614099992439,
+real,40,1,ILP (scipy HiGHS),True,0.0,0.007853599992813542,
+real,40,1,Greedy + repair,True,0.0,0.04899509999086149,
+real,40,1,Branch & bound,True,0.0,0.003562400001101196,0.0
+real,40,1,Genetic algorithm,True,0.5585003287702341,3.3400101000152063,
+real,40,2,ILP (scipy HiGHS),True,0.0,0.008545199991203845,
+real,40,2,Greedy + repair,True,0.0,0.047493699996266514,
+real,40,2,Branch & bound,True,0.0,0.003855999995721504,0.0
+real,40,2,Genetic algorithm,True,0.6433621858276923,3.7198482000094373,
+real,60,0,ILP (scipy HiGHS),True,0.0,0.012962200009496883,
+real,60,0,Greedy + repair,True,0.0,0.10632749999058433,
+real,60,0,Branch & bound,True,0.0,0.0040785000019241124,0.0
+real,60,0,Genetic algorithm,True,0.49585749797853834,2.7467751000076532,
+real,60,1,ILP (scipy HiGHS),True,0.0,0.012919799977680668,
+real,60,1,Greedy + repair,True,0.0,0.0769704999984242,
+real,60,1,Branch & bound,True,0.0,0.004354200005764142,0.0
+real,60,1,Genetic algorithm,True,0.24479062376355565,3.4222798999981023,
+real,60,2,ILP (scipy HiGHS),True,0.0,0.010948599985567853,
+real,60,2,Greedy + repair,True,0.0,0.13017120002768934,
+real,60,2,Branch & bound,True,0.0,0.0039388000150211155,0.0
+real,60,2,Genetic algorithm,True,0.2543082563260459,5.965431000018725,
+real,90,0,ILP (scipy HiGHS),True,0.0,0.2282333000039216,
+real,90,0,Greedy + repair,True,0.43843144678660406,0.09333629999309778,
+real,90,0,Branch & bound,True,0.0,0.8502010999945924,143.0
+real,90,0,Genetic algorithm,True,0.0,4.509691300016129,
+real,90,1,ILP (scipy HiGHS),True,0.0,0.07917879999149591,
+real,90,1,Greedy + repair,True,1.3325349818720613,0.1436274999869056,
+real,90,1,Branch & bound,True,0.0,1.51158530000248,259.0
+real,90,1,Genetic algorithm,True,0.6231960173371652,4.860831400001189,
+real,90,2,ILP (scipy HiGHS),True,0.0,0.09569420001935214,
+real,90,2,Greedy + repair,True,0.05925039601505692,0.1482976000115741,
+real,90,2,Branch & bound,True,0.0,0.8091348000161815,143.0
+real,90,2,Genetic algorithm,True,0.05925039601505692,4.815292100014631,
+real,130,0,ILP (scipy HiGHS),True,0.0,0.1401950999861583,
+real,130,0,Greedy + repair,True,0.0,0.20720599999185652,
+real,130,0,Branch & bound,True,0.0,0.4443689000036102,65.0
+real,130,0,Genetic algorithm,True,0.04555422825721392,4.439803399989614,
+real,130,1,ILP (scipy HiGHS),True,0.0,0.033656799991149455,
+real,130,1,Greedy + repair,True,4.822981660645883,0.09753299999283627,
+real,130,1,Branch & bound,True,0.0,12.684420000005048,1833.0
+real,130,1,Genetic algorithm,True,0.17344720506169825,4.543911000015214,
+real,130,2,ILP (scipy HiGHS),True,0.0,0.37107969998032786,
+real,130,2,Greedy + repair,True,1.3761184928834285,0.24724440000136383,
+real,130,2,Branch & bound,True,0.0,0.2884108000143897,41.0
+real,130,2,Genetic algorithm,True,0.0,2.410217399999965,
+real,172,0,ILP (scipy HiGHS),True,0.0,0.07788200001232326,
+real,172,0,Greedy + repair,True,6.151585112917325,0.04711340001085773,
+real,172,0,Branch & bound,True,0.0,0.22028270000009798,40.0
+real,172,0,Genetic algorithm,True,0.0,3.9506607999792323,
+real,172,1,ILP (scipy HiGHS),True,0.0,0.05075080000096932,
+real,172,1,Greedy + repair,True,6.151585112917324,0.039150500000687316,
+real,172,1,Branch & bound,True,0.0020290503255397455,3.6127175000146963,471.0
+real,172,1,Genetic algorithm,True,0.17865940181014098,7.944698100007372,
+real,172,2,ILP (scipy HiGHS),True,0.0,0.15549529998679645,
+real,172,2,Greedy + repair,True,6.151585112917325,0.14704760001040995,
+real,172,2,Branch & bound,True,0.002029050325539746,6.1580606999923475,451.0
+real,172,2,Genetic algorithm,True,0.0,11.227451599988854,
+synthetic,250,0,ILP (scipy HiGHS),True,0.0,0.0425219000026118,
+synthetic,250,0,Greedy + repair,True,2.4451205563665783,1.0339028000016697,
+synthetic,250,0,Branch & bound,True,0.0,0.16933550001704134,19.0
+synthetic,250,0,Genetic algorithm,True,1.0255884620171831,6.040199500013841,
+synthetic,250,1,ILP (scipy HiGHS),True,0.0,0.5260401999985334,
+synthetic,250,1,Greedy + repair,True,1.9397498448480133,0.632487900002161,
+synthetic,250,1,Branch & bound,True,0.0,2.1391391000070143,176.0
+synthetic,250,1,Genetic algorithm,True,2.525972574641145,6.551784600014798,
+synthetic,250,2,ILP (scipy HiGHS),True,0.0,0.31592839999939315,
+synthetic,250,2,Greedy + repair,True,4.63601147242436,0.6718500000133645,
+synthetic,250,2,Branch & bound,True,0.0,4.017564900015714,331.0
+synthetic,250,2,Genetic algorithm,True,2.3913994312744276,6.6648100999882445,
+synthetic,500,0,ILP (scipy HiGHS),True,0.0,0.172308899986092,
+synthetic,500,0,Greedy + repair,True,2.1597737139082267,2.8362643999862485,
+synthetic,500,0,Branch & bound,True,0.0,3.165360100014368,120.0
+synthetic,500,0,Genetic algorithm,True,2.5145971670134117,6.60662589999265,
+synthetic,500,1,ILP (scipy HiGHS),True,0.0,0.22783820002223365,
+synthetic,500,1,Greedy + repair,True,4.466750855288354,2.256575299979886,
+synthetic,500,1,Branch & bound,True,0.0,5.436388300004182,200.0
+synthetic,500,1,Genetic algorithm,True,1.9306088495146818,6.629582900000969,
+synthetic,500,2,ILP (scipy HiGHS),True,0.0,0.24167299998225644,
+synthetic,500,2,Greedy + repair,True,4.153172008397193,2.5667153999966104,
+synthetic,500,2,Branch & bound,True,0.0,11.1740985000215,406.0
+synthetic,500,2,Genetic algorithm,True,3.082035037325388,6.768685999995796,
+synthetic,1000,0,ILP (scipy HiGHS),True,0.0,0.32601449999492615,
+synthetic,1000,0,Greedy + repair,True,13.00420323410691,3.955584000010276,
+synthetic,1000,0,Branch & bound,True,0.0,7.424467400007416,109.0
+synthetic,1000,0,Genetic algorithm,True,4.255822907590388,6.649076200003037,
+synthetic,1000,1,ILP (scipy HiGHS),True,0.0,1.5713846999860834,
+synthetic,1000,1,Greedy + repair,True,3.1459965751753853,6.7210365000064485,
+synthetic,1000,1,Branch & bound,True,0.0,9.415311899996595,140.0
+synthetic,1000,1,Genetic algorithm,True,4.076697698031281,6.0768931999919005,
+synthetic,1000,2,ILP (scipy HiGHS),True,0.0,1.3622390999807976,
+synthetic,1000,2,Greedy + repair,True,4.83767599221781,5.726814599998761,
+synthetic,1000,2,Branch & bound,True,0.0,8.009616199997254,120.0
+synthetic,1000,2,Genetic algorithm,True,1.9274067220334465,5.959810500004096,

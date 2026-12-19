@@ -1,0 +1,89 @@
+[pool] dropping 10 of 182 players (role Unknown / missing price or rating): Shreyas Gopal, Ramakrishna Ghosh, Vipraj Nigam, Madhav Tiwari, Tripurana Vijay, Manvanth Kumar L, Yuvraj Chaudhary, Venkata Satyanarayana Penmetsa, Shrijith Krishnan, Musheer Khan
+[pool] 172 players from players_2025.csv; roles {'Bowler': 66, 'All-Rounder': 57, 'Batter': 31, 'Wicketkeeper': 18}
+
+Baseline: objective 364.63, XI 361.23, cost 119.95 cr, LP bound 365.39
+
+[1] PURSE SWEEP
+ purse  objective  xi_value   cost  squad_size  lp_bound  purse_shadow_price  ilp_gain_per_cr
+    40     210.48    215.48  40.00          18    226.68                4.22              NaN
+    50     261.87    267.48  49.85          18    262.23                2.42             5.14
+    60     276.91    282.52  60.00          18    282.04                1.72             1.50
+    70     295.34    299.99  69.60          18    299.28                1.72             1.84
+    80     314.13    318.75  79.85          18    316.45                1.70             1.88
+    90     329.40    335.43  90.00          18    333.40                1.70             1.53
+   100     345.11    347.32  99.95          18    348.67                1.35             1.57
+   110     358.30    360.15 110.00          18    358.77                0.66             1.32
+   120     364.63    361.23 119.95          18    365.39                0.66             0.63
+   130     371.77    375.08 129.90          18    371.92                0.62             0.71
+   140     377.91    376.15 139.85          18    378.06                0.61             0.61
+   150     383.78    376.08 149.95          18    383.94                0.58             0.59
+   160     388.88    376.15 158.85          18    389.38                0.44             0.51
+   170     392.00    378.85 170.00          18    392.30                0.21             0.31
+   180     394.18    378.85 179.05          19    394.32                0.15             0.22
+   190     395.58    378.85 189.55          19    395.85                0.15             0.14
+   200     396.33    378.85 197.75          19    397.37                0.15             0.07
+
+    at 120 cr: LP shadow price +0.662/cr | ILP 119->120 +0.871/cr | ILP 120->121 +0.475/cr
+
+[2] LAGRANGIAN RELAXATION OF THE PURSE
+    lambda* = 0.6617 rating per crore
+    bounds:  ILP optimum 364.627  <=  Lagrangian dual 365.391  vs  LP bound 365.391
+    Lagrangian gap 0.209%   LP gap 0.209%
+
+    Best value (rating - lambda* x price):
+          player         role  price_cr  rating  surplus
+        KL Rahul Wicketkeeper      14.0    77.3     68.0
+  Faf Du Plessis       Batter       2.0    60.8     59.5
+     Jos Buttler Wicketkeeper      15.8    61.2     50.8
+    Devon Conway       Batter       6.2    52.9     48.7
+    Rishabh Pant Wicketkeeper      27.0    45.2     27.4
+ Quinton De Kock Wicketkeeper       3.6    20.0     17.7
+Yuzvendra Chahal       Bowler      18.0    27.2     15.3
+       Phil Salt Wicketkeeper      11.5    21.1     13.5
+
+    Most overpriced:
+              player        role  price_cr  rating  surplus
+Ravichandaran Ashwin All-Rounder       9.8   -24.1    -30.5
+        Deepak Hooda All-Rounder       1.7   -31.5    -32.6
+       Krunal Pandya All-Rounder       5.8   -29.0    -32.8
+         Harry Brook      Batter       6.2   -30.2    -34.3
+      Shahbaz Ahamad All-Rounder       2.4   -36.7    -38.3
+          Sam Curran All-Rounder       2.4   -39.8    -41.4
+
+[3] RULE SENSITIVITY (one rule changed at a time, purse 120)
+                    rule  value  objective  delta_objective                                           xi_in                                      xi_out                                            note
+   XI bowling options >=      4     368.79             4.16                                  Rahul Tripathi                                Manav Suthar 5 is the cricket minimum (20 overs, max 4 each)
+   XI bowling options >=      5     364.63             0.00                                                                                             5 is the cricket minimum (20 overs, max 4 each)
+   XI bowling options >=      6     348.59           -16.04                                     Trent Boult                                   Phil Salt 5 is the cricket minimum (20 overs, max 4 each)
+   XI bowling options >=      7     318.86           -45.76 Syed Khaleel Ahmed, Trent Boult, Venkatesh Iyer       Manav Suthar, Phil Salt, Rishabh Pant 5 is the cricket minimum (20 overs, max 4 each)
+   XI batting options >=      4     364.63             0.00                                                                                                                                            
+   XI batting options >=      5     364.63             0.00                                                                                                                                            
+   XI batting options >=      6     364.63             0.00                                                                                                                                            
+   XI batting options >=      7     364.63             0.00                                                                                                                                            
+          XI overseas <=      2     316.64           -47.99                    Ishan Kishan, Rahul Tripathi                     Devon Conway, Phil Salt                                   IPL rule is 4
+          XI overseas <=      3     352.86           -11.76                                    Ishan Kishan                                   Phil Salt                                   IPL rule is 4
+          XI overseas <=      4     364.63             0.00                                                                                                                               IPL rule is 4
+          XI overseas <=      5     364.85             0.22                                 Lungisani Ngidi                                Manav Suthar                                   IPL rule is 4
+          XI overseas <=      6     364.86             0.23   Lungisani Ngidi, Quinton De Kock, Trent Boult Gurnoor Singh Brar, Manav Suthar, Phil Salt                                   IPL rule is 4
+       squad overseas <=      6     364.63             0.00                                                                                                                               IPL rule is 8
+       squad overseas <=      8     364.63             0.00                                                                                                                               IPL rule is 8
+       squad overseas <=     10     364.63             0.00                                                                                                                               IPL rule is 8
+        squad keepers >=      1     364.63             0.00                                                                                                                                            
+        squad keepers >=      2     364.63             0.00                                                                                                                                            
+        squad keepers >=      3     364.63             0.00                                                                                                                                            
+squad bowling options >=      6     364.63             0.00                                                                                                                                            
+squad bowling options >=      8     364.63             0.00                                                                                                                                            
+squad bowling options >=     10     364.63             0.00                                                                                                                                            
+squad bowling options >=     12     362.85            -1.78                              Syed Khaleel Ahmed                          Gurnoor Singh Brar                                                
+           squad size >=     18     364.63             0.00                                                                                                                              IPL rule is 18
+           squad size >=     20     362.45            -2.17                                                                                                                              IPL rule is 18
+           squad size >=     22     360.63            -4.00                                                                                                                              IPL rule is 18
+
+[4] BENCH WEIGHT RHO
+ rho  xi_value   cost  squad_size                                              xi_in                                      xi_out
+0.00    364.46 116.95          18 Deepak Chahar, Quinton De Kock, Syed Khaleel Ahmed Gurnoor Singh Brar, Manav Suthar, Phil Salt
+0.10    364.46 119.90          18 Deepak Chahar, Quinton De Kock, Syed Khaleel Ahmed Gurnoor Singh Brar, Manav Suthar, Phil Salt
+0.25    361.23 119.95          18                                                                                               
+0.50    361.23 119.95          18                                                                                               
+
+saved CSVs and figures to C:\Users\manish\OneDrive\Desktop\ipl-auction-optimization\ipl-auction-optimization\results

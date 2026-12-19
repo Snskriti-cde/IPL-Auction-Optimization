@@ -1,0 +1,12 @@
+
+Pool: 172 players | purse 120 cr | RHO 0.25
+
+LP relaxation bound 365.39  | ILP optimum 364.63  | integrality gap 0.2094%
+Shadow prices at the LP optimum: purse +0.66, squad_min -0.98, xi_overseas +0.28, xi_bowl -15.56, xi_size +14.76
+
+Method                  objective   XI value   cost       gap vs optimum   time
+ILP (scipy HiGHS)       obj    364.63  XI    361.23  cost  119.95  gap-to-opt  0.000%     0.265s
+Greedy + repair         obj    342.20  XI    329.88  cost  119.90  gap-to-opt  6.152%     0.448s
+Branch & bound          obj    364.63  XI    361.23  cost  119.95  gap-to-opt  0.000%     1.319s
+
+B&B: 40 nodes, status optimal (gap <= 0.01%), root bound 365.39, proven gap 0.0000%

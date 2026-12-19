@@ -1,0 +1,5 @@
+rho,objective,xi_value,cost,squad_size,feasible,delta_objective,xi_in,xi_out,bench
+0.0,364.4557938578412,364.4557938578412,116.95,18,True,-0.17140353879608483,"Deepak Chahar, Quinton De Kock, Syed Khaleel Ahmed","Gurnoor Singh Brar, Manav Suthar, Phil Salt","Abhinandan Singh, Ashok Sharma, Ashwani Kumar, Atharva Taide, Kumar Kartikeya Singh, Pravin Dubey, Raj Angad Bawa"
+0.1,363.3549269742027,364.4557938578412,119.9,18,True,-1.2722704224345307,"Deepak Chahar, Quinton De Kock, Syed Khaleel Ahmed","Gurnoor Singh Brar, Manav Suthar, Phil Salt","Gurnoor Singh Brar, Kulwant Khejroliya, Kumar Kushagra, Lungisani Ngidi, M. Siddharth, Manav Suthar, Manish Pandey"
+0.25,364.62719739663726,361.2250150644931,119.94999999999999,18,True,0.0,,,"Ashok Sharma, Kulwant Khejroliya, Lungisani Ngidi, M. Siddharth, Prince Yadav, Quinton De Kock, Rahul Tripathi"
+0.5,368.02937972878135,361.2250150644931,119.94999999999999,18,True,3.4021823321440934,,,"Bevan John Jacobs, Kulwant Khejroliya, Kumar Kartikeya Singh, Lungisani Ngidi, M. Siddharth, Quinton De Kock, Rahul Tripathi"
